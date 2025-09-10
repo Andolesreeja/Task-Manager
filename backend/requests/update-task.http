@@ -1,0 +1,10 @@
+PUT http://localhost:5000/api/tasks/68c05b874ee74b19f7a5a8ff
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY4YzA1MWVjMmFjZTI5YTA1N2U1YTc3MyIsImlhdCI6MTc1NzQzNDM4NSwiZXhwIjoxNzU3NDM3OTg1fQ.Fz2XPiEBlY_41BOTPQG-UrmZtGRga9bIQGlUOJBJtoQ
+
+Content-Type: application/json
+
+{
+  "title": "Updated Task Title",
+  "description": "Updated description",
+  "completed": true
+}
